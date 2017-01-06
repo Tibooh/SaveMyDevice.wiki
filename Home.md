@@ -1,0 +1,1 @@
+http://savemydevice.blogspot.fr/
